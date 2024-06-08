@@ -2,6 +2,7 @@
 
 https://qiita.com/Hashimoto-Noriaki/items/6e183f738289cf288b23
 
+
 ### Gitの命名規則
 
 https://qiita.com/Hashimoto-Noriaki/items/5d990e21351b331d2aa1
@@ -39,6 +40,9 @@ https://zenn.dev/norihashimo/articles/ec2f18ba856729
 
 ### コミットメッセージ変更
 https://qiita.com/kenose0328/items/185f7e8634d816c85a84
+
+### developmentブランチ作成方法
+https://zenn.dev/norihashimo/articles/e73a347dc08074
 
 ### 最低限知るべきgit操作
 

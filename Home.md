@@ -15,4 +15,11 @@ docker compose up -d
  docker compose run web rails server
 ```
 
+### サーバー停止
+```
+docker compose down
+```
+
+
+
 

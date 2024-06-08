@@ -1,4 +1,4 @@
-#環境構築(docker)
+# 環境構築(docker)
 ### ビルド
 ```
 docker compose build
@@ -20,6 +20,9 @@ docker compose up -d
 docker compose down
 ```
 
-
+### DB作成とマイグレーション実行
+```
+ docker compose run web rails db:create
+```
 
 

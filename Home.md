@@ -1,4 +1,4 @@
-# 環境構築(docker)
+## 環境構築(docker)
 ### ビルド
 ```
 docker compose build

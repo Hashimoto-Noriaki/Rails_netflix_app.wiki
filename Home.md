@@ -1,1 +1,18 @@
-Welcome to the rails_netflix_app wiki!
+#環境構築(docker)
+### ビルド
+```
+docker compose build
+```
+
+### 起動
+```
+docker compose up -d
+```
+
+### サーバー起動
+```
+ docker compose run web rails s
+ docker compose run web rails server
+```
+
+

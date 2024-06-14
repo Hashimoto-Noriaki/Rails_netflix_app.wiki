@@ -1,3 +1,7 @@
+### 直前のコミット取り消し
+```
+git reset --soft HEAD^
+```
 ### git pullと　git pull --rebaseの違い
 
 https://qiita.com/Hashimoto-Noriaki/items/6e183f738289cf288b23

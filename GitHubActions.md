@@ -1,7 +1,6 @@
-# 不要と判断した場合
+### 不要と判断した場合
 GithubActionsが不要と判断した場合は削除。
-
-
+https://github.com/Hashimoto-Noriaki/rails_netflix_app/pull/20#issue-2353458359
 
 ### 資料
 https://qiita.com/tomtang/items/bb56e206d757dca1ac8b#github-actions%E3%81%A8%E3%81%AF

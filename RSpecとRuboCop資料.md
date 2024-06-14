@@ -16,6 +16,6 @@ https://qiita.com/jnchito/items/607f956263c38a5fec24
 ### RSpec導入
 https://qiita.com/Hashimoto-Noriaki/items/ea172c7c5bcb73927a7c
 
-# RuboCop
+### RuboCop
 https://zenn.dev/norihashimo/articles/f857740e484b9d
 

@@ -1,3 +1,8 @@
+# 不要と判断した場合
+GithubActionsが不要と判断した場合は削除。
+
+
+
 ### 資料
 https://qiita.com/tomtang/items/bb56e206d757dca1ac8b#github-actions%E3%81%A8%E3%81%AF
 

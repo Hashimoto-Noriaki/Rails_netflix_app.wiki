@@ -1,7 +1,17 @@
-### 直前のコミット取り消し
+### 直前のコミット取り消し、打ち消し、上書き
+直前のコミット取り消し
 ```
 git reset --soft HEAD^
 ```
+打ち消し
+```
+git revert コミットのハッシュ値
+```
+上書き
+```
+git commit --amend
+```
+
 ### git pullと　git pull --rebaseの違い
 
 https://qiita.com/Hashimoto-Noriaki/items/6e183f738289cf288b23

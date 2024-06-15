@@ -1,17 +1,3 @@
-### 直前のコミット取り消し、打ち消し、上書き
-直前のコミット取り消し
-```
-git reset --soft HEAD^
-```
-打ち消し
-```
-git revert コミットのハッシュ値
-```
-上書き
-```
-git commit --amend
-```
-
 ### git pullと　git pull --rebaseの違い
 
 https://qiita.com/Hashimoto-Noriaki/items/6e183f738289cf288b23
@@ -61,3 +47,17 @@ https://zenn.dev/norihashimo/articles/e73a347dc08074
 ### 最低限知るべきgit操作
 
 https://qiita.com/Hashimoto-Noriaki/items/b38aa0d0ea622f75e672
+
+### 直前のコミット取り消し、打ち消し、上書き
+直前のコミット取り消し
+```
+git reset --soft HEAD^
+```
+打ち消し
+```
+git revert コミットのハッシュ値
+```
+上書き
+```
+git commit --amend
+```
